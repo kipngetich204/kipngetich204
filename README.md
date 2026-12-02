@@ -6,11 +6,11 @@ For me, development isn't just writing lines of code — it's experimenting, lea
 
 ## Current Mission 
 
-🔹 Building with **Python**, **JavaScript**, **React**, and **TypeScript**
-🔹 Exploring the AI ecosystem with **LangChain**, **LangSmith**, and **LangGraph**
-🔹 Creating clean interfaces using **Tailwind CSS**
-🔹 Working with **Microsoft Platforms** including **Power BI**, **Power Apps**, **SharePoint**, and **Power Automate**
-🔹 Constantly learning better ways to build scalable, smarter systems
+- Building with **Python**, **JavaScript**, **React**, and **TypeScript**
+- Exploring the AI ecosystem with **LangChain**, **LangSmith**, and **LangGraph**
+- Creating clean interfaces using **Tailwind CSS**
+- Working with **Microsoft Platforms** including **Power BI**, **Power Apps**, **SharePoint**, and **Power Automate**
+- Constantly learning better ways to build scalable, smarter systems
 
 ## Things I Enjoy 
 
